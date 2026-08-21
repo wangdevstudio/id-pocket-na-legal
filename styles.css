@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light dark;
+  --accent: #5c50f2;
+  --background: #f5f5fa;
+  --surface: rgba(255, 255, 255, 0.88);
+  --text: #16161a;
+  --muted: #62626d;
+  --border: rgba(30, 30, 40, 0.12);
+  --shadow: 0 16px 44px rgba(35, 32, 90, 0.10);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #08080b;
+    --surface: rgba(28, 28, 34, 0.88);
+    --text: #f7f7fb;
+    --muted: #aaaab4;
+    --border: rgba(255, 255, 255, 0.12);
+    --shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 85% 0%, rgba(92, 80, 242, 0.16), transparent 34rem),
+    var(--background);
+  line-height: 1.62;
+}
+
+main {
+  width: min(780px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 72px;
+}
+
+header, article, .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(20px);
+}
+
+header, article { padding: clamp(24px, 5vw, 44px); }
+article { margin-top: 20px; }
+
+h1, h2 { line-height: 1.18; letter-spacing: -0.025em; }
+h1 { margin: 0 0 12px; font-size: clamp(2rem, 8vw, 3.5rem); }
+h2 { margin: 2rem 0 0.5rem; font-size: 1.25rem; }
+p, ul { margin: 0.65rem 0; }
+ul { padding-left: 1.25rem; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.muted { color: var(--muted); }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+nav a {
+  display: inline-flex;
+  padding: 9px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.card { padding: 22px; }
+.card h2 { margin-top: 0; }
+footer { margin-top: 24px; text-align: center; color: var(--muted); font-size: 0.92rem; }
+
+@media (max-width: 520px) {
+  main { padding-top: 20px; }
+  header, article { border-radius: 20px; }
+}
