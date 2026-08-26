@@ -3,34 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy, terms, and support resources for ID Pocket.">
-  <title>ID Pocket — Legal &amp; Support</title>
+  <meta name="description" content="ID Pocket helps you keep your household's important documents organized privately on your iPhone.">
+  <meta name="theme-color" content="#5c50f2">
+  <meta property="og:title" content="ID Pocket — Keep important documents organized privately.">
+  <meta property="og:description" content="A private, on-device document organizer for your household.">
+  <meta property="og:type" content="website">
+  <title>ID Pocket — Private document organizer</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <header>
-      <p class="eyebrow">ID Pocket</p>
-      <h1>Legal &amp; Support</h1>
-      <p class="muted">Official resources for the North America edition of ID Pocket.</p>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ID Pocket home">
+      <img class="brand-icon" src="assets/id-pocket-app-icon.png" width="128" height="128" alt="">
+      <span>ID Pocket</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
 
-    <section class="grid" aria-label="Resources">
-      <a class="card" href="privacy.html">
-        <h2>Privacy Policy</h2>
-        <p class="muted">How ID Pocket processes and protects information.</p>
-      </a>
-      <a class="card" href="terms.html">
-        <h2>Terms of Use</h2>
-        <p class="muted">Product limitations, responsibilities, and subscription terms.</p>
-      </a>
-      <a class="card" href="support.html">
-        <h2>Support</h2>
-        <p class="muted">Help, troubleshooting details, and contact information.</p>
-      </a>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">For your household</p>
+        <h1 id="hero-title">A private place for the documents your household needs.</h1>
+        <p class="hero-lede">Keep passports, licences, IDs, health cards, and important dates together on your iPhone.</p>
+        <div class="hero-actions">
+          <span class="app-store-button unavailable" role="status" aria-label="ID Pocket is coming soon to the App Store">
+            <span class="app-store-glyph" aria-hidden="true"></span>
+            <span><small>Coming soon on the</small><strong>App Store</strong></span>
+          </span>
+          <a class="text-action" href="support.html">Get support <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="availability-note">ID Pocket is currently being reviewed by Apple.</p>
+      </div>
+
+      <figure class="hero-visual">
+        <img class="hero-screen" src="assets/id-pocket-documents.png" width="1206" height="2622" alt="ID Pocket showing household documents organized in one list">
+      </figure>
     </section>
 
-    <footer>Copyright © 2026 ID Pocket. All rights reserved.</footer>
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="section-heading">
+        <h2 id="how-title">The details you need, in one clear place.</h2>
+      </div>
+      <div class="feature-layout">
+        <div class="feature-gallery" aria-label="ID Pocket screens">
+          <figure><img src="assets/id-pocket-family.png" width="1206" height="2622" loading="lazy" alt="ID Pocket People screen for organizing family members"></figure>
+          <figure><img src="assets/id-pocket-icloud.png" width="1206" height="2622" loading="lazy" alt="ID Pocket iCloud Sync and Backup screen"></figure>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon feature-icon-purple" aria-hidden="true">01</span>
+            <div>
+              <h3>Organize by person</h3>
+              <p>Keep each family member’s documents together, while still seeing the whole household at a glance.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon feature-icon-blue" aria-hidden="true">02</span>
+            <div>
+              <h3>Keep the useful details</h3>
+              <p>Add photos, document information, notes, issue dates, and expiration dates to one record.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon feature-icon-green" aria-hidden="true">03</span>
+            <div>
+              <h3>Back up when you choose</h3>
+              <p>Use local backups or optional iCloud backup and sync when it fits your needs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy-band" id="privacy" aria-labelledby="privacy-title">
+      <div>
+        <p class="eyebrow">Your information stays yours</p>
+        <h2 id="privacy-title">Designed around on-device privacy.</h2>
+      </div>
+      <div class="privacy-copy">
+        <p>Your records, photos, search, and document recognition are processed on your device. ID Pocket does not run an account system or document-storage server.</p>
+        <p>Information leaves the app only when you choose an action such as exporting, sharing, or creating a backup.</p>
+        <a class="text-action" href="privacy.html">Read the Privacy Policy <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="section export-section" aria-labelledby="export-title">
+      <div class="export-copy">
+        <p class="eyebrow">Share on your terms</p>
+        <h2 id="export-title">When you need a copy, make one you can control.</h2>
+        <p>Export document photos or PDFs when it is useful. Add an optional watermark for personal use, keep the original photos, and choose what leaves your device.</p>
+        <p class="disclaimer">ID Pocket is a personal organization tool. It is not a government-issued wallet, an official digital identity, or a document-verification service.</p>
+      </div>
+      <figure class="export-preview">
+        <img src="assets/id-pocket-copies.png" width="1206" height="2622" loading="lazy" alt="ID Pocket export preview with PDF and PNG options">
+      </figure>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><img class="brand-icon" src="assets/id-pocket-app-icon.png" width="128" height="128" alt=""><span>ID Pocket</span></a>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="support.html">Support</a>
+    </div>
+    <p>© 2026 Wang Dev Studio. All rights reserved.</p>
+  </footer>
 </body>
 </html>

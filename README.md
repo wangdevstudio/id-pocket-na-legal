@@ -1,8 +1,8 @@
-# ID Pocket Legal & Support
+# ID Pocket website, legal & support
 
-Public legal and support pages for the North America edition of ID Pocket.
+Public landing page, legal, and support pages for the North America edition of ID Pocket.
 
-- `index.html` — page directory
+- `index.html` — product landing page
 - `privacy.html` — privacy policy
 - `terms.html` — terms of use and subscription terms
 - `support.html` — customer support
